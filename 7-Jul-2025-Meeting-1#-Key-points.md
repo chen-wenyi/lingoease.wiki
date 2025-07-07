@@ -1,0 +1,59 @@
+
+## Goal
+
+Support English learners by providing simplified, level appropriate audio conten, helping them focus on listening practice.
+
+## Overall Flow
+
+Original audio/video → Original transcript → Simplified transcript → Simplified audio
+
+## Functionalities
+
+**Cross-platform**
+
+- A web app accessible across mutiple platforrms (desktop, tablet, mobile)
+
+**API Key configuration**
+
+- Provide a clear instruction/guide for users without API keys
+
+**Input priority**
+
+- Audio is primary input, text is supplementary
+
+**File upload support**
+
+- Upload options: Audio and video
+- Supported formats: mp3, mp4, AVI, or streaming services
+
+**Language Level** 
+
+- Users can set English proficiency level
+    - Beginner (500 words)
+    - Intermediate (1000 words)
+    - Advanced (Say 2000 words)
+- Maintain persistent predefined lists (e.g., word lists/idioms) as files
+    - Can be updated by researchers/developers periodically
+
+## User Interface
+
+- Proficiency Level Setting
+- Button to upload audio/video
+- Button to play simplified audio
+- Support simplified transcript display
+- Additional screen to review:
+    - Original audio(video? maybe)
+    - Original transcript
+
+## **Technology & Reference**
+
+- Speech-to-text models:
+    - OpenAI GPT-4o Transcribe, Whisper
+    - Google Cloud Speech-to-Text
+- Reference product:
+    - Fluentsea - for UX and feature inspiration
+
+## Version Control & Sharing
+
+Use Github to version control source code
+

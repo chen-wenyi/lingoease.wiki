@@ -24,14 +24,18 @@ Original audio/video → Original transcript → Simplified transcript → Simpl
 **File upload support**
 
 - Upload options: Audio and video
-- Supported formats: mp3, mp4, AVI, or streaming services
+- Supported formats:
+    - mp3, mp4, AVI...
+    - streaming services (Low priority)
 
 **Language Level** 
 
 - Users can set English proficiency level
-    - Beginner (500 words)
-    - Intermediate (1000 words)
-    - Advanced (Say 2000 words)
+    - Beginner (~500 wf))
+    - Elementary (~1000 wf)
+    - Lower-intermediate (~2000 wf)
+    - Intermediate (~3000 wf)
+    - Higher-intermediate (~4000 wf)
 - Maintain persistent predefined lists (e.g., word lists/idioms) as files
     - Can be updated by researchers/developers periodically
 

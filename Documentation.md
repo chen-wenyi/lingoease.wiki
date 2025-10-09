@@ -10,7 +10,6 @@
 9. [Workflow](#workflow)
 10. [Development Guide](#development-guide)
 11. [Deployment](#deployment)
-12. [Contributing](#contributing)
 
 ## Project Overview
 

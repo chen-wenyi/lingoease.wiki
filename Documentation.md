@@ -441,46 +441,9 @@ src/
 - Configure file upload limits
 - Set up monitoring and logging
 
-## Contributing
-
-### Getting Started
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-### Development Workflow
-1. **Setup**: Follow installation guide
-2. **Development**: Use `pnpm dev` for local development
-3. **Testing**: Test all functionality before submitting
-4. **Documentation**: Update docs for new features
-
-### Code Review Process
-- All changes require review
-- Ensure tests pass
-- Check for TypeScript errors
-- Verify responsive design
-- Test with different API keys
-
-### Reporting Issues
-- Use GitHub issues
-- Provide detailed reproduction steps
-- Include browser/device information
-- Attach relevant logs or screenshots
-
----
-
 ## License
 
 This project is private and proprietary. All rights reserved.
-
-## Support
-
-For support and questions:
-- Create an issue in the repository
-- Contact the development team
-- Check the documentation for common solutions
 
 ---
 

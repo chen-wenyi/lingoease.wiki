@@ -5,7 +5,4 @@ Welcome to the lingoease wiki!
 
 
 
-[Project Documentation](https://github.com/chen-wenyi/lingoease/wiki/LingoEase-Documentation)
-
-
 

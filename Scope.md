@@ -1,4 +1,7 @@
 
+<img width="301" height="281" alt="image" src="https://github.com/user-attachments/assets/c37be450-c9d4-4a8f-8f51-65206bfec6ec" />
+
+
 ## Goal
 
 Support English learners by providing simplified, level appropriate audio conten, helping them focus on listening practice.
